@@ -1,0 +1,60 @@
+HELP.md
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+
+Learning Notes
+
+While working on this project, I learned how to create and manage a Gradle project using Java.
+I explored how Gradle handles builds, dependencies, and project structure.
+Some of the key things I learned include:
+
+Understanding the Gradle folder structure (src/main/java, src/test/java, build/, etc.).
+
+Learning how the Gradle Wrapper (gradlew and gradlew.bat) helps to run builds without installing Gradle globally.
+
+Building and running the project using Gradle commands like:
+
+./gradlew build
+./gradlew run
+
+
+Exploring how dependencies are added in the build.gradle file.
+
+Gaining a clear understanding of how Gradle automates the compile, test, and package phases in a Java project.
+
+This helped me improve my understanding of project setup, build automation, and Java development workflow using Gradle.
